@@ -6,5 +6,5 @@ Rules for Claude when working in this repository:
 - Before you start, ask me any questions you need answered.
 - Ask before adding anything new.
 - Suggest improvements.
-- Test within your environment.
+- Test changes in your own environment before telling me they work.
 - When generating something, always re-generate it in its entirety.
