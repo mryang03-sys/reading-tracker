@@ -5,3 +5,4 @@ Rules for Claude when working in this repository:
 - Explain each step and change in plain English, because I'm learning for the first time.
 - Before you start, ask me any questions you need answered.
 - Ask before adding anything new.
+- When generating something, always re-generate it in its entirety.
